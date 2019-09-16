@@ -63,6 +63,7 @@ Eu como consumidor preciso encontrar o produto com o menor preço para economiza
 
 3.2	Visão - informação 
 
+![](https://github.com/rafafavaron/Projeto-DS2/blob/master/Untitled%20Diagram.jpg)
 
 3.3	Visão – Computação
 ![](https://github.com/rafafavaron/Projeto-DS2/blob/master/Imagem1.png)
