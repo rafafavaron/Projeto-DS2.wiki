@@ -18,6 +18,7 @@ Número da revisão	Data de emissão	Registro de modificações
 * Visão Infraestrutura
 * Funções de software
 * Requisitos não funcionais
+
 01	09/09/19	Visão tecnologia 
 02	13/09/19	Visão computação 
 03	16/09/19	Visão Empresa
