@@ -20,7 +20,7 @@ Número da revisão	Data de emissão	Registro de modificações
 * Requisitos não funcionais
 01	09/09/19	Visão tecnologia 
 02	13/09/19	Visão computação 
-03		
+03	16/09/19	Visão Empresa
 04		
 05		
 06		
@@ -32,10 +32,10 @@ Número da revisão	Data de emissão	Registro de modificações
 
 
 Envolvidos na elaboração 
-Caio Marques Ribeiro
-Rafael Favaron
-Rafael Fecchio
-Fellipe Roveri
+Caio Marques Ribeiro,
+Rafael Favaron,
+Rafael Fecchio,
+Fellipe Roveri.
  
 Controle de Versão
 Versão	Data	Razões para alteração	Responsável
