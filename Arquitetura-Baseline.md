@@ -48,9 +48,11 @@ Versão	Data	Razões para alteração	Responsável
 –	Criar um serviço de busca de produto de esporte para ajudar ao consumidor a achar produtos com o melhor preço em lojas de confiança na internet com rapidez 
 
 2.	DETALHES DO PRODUTO
+
 Um site que ira buscar as melhores empresas na internet que seja confiável e tenha o melhor preço para o consumirdor, para o consumidor achar rapidamente um site confiável e com um preço barato para economizar sem ter muita procura.
  
-3.VISÕES
+3.      VISÕES
+
 Nessa seção do documento são descritas as visões do sistema, cada visão é uma abordagem ao sistema proposto evidenciando características específicas. Dessa forma, cada visão evidência as informações mais importantes do software para o interesse de análise de cada público alvo.
 
 3.1	Visão – Empresa
