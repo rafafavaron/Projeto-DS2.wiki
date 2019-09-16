@@ -52,7 +52,7 @@ Um site que ira buscar as melhores empresas na internet que seja confiável e te
 3.VISÕES
 Nessa seção do documento são descritas as visões do sistema, cada visão é uma abordagem ao sistema proposto evidenciando características específicas. Dessa forma, cada visão evidência as informações mais importantes do software para o interesse de análise de cada público alvo.
 3.1	Visão – Empresa
-– 
+ ![](https://github.com/rafafavaron/Projeto-DS2/blob/master/Untitled%20Diagram.jpg)
 3.1.1	– Modelar os  Processos de Negócio 
 Eu como consumidor preciso encontrar o produto com o menor preço para economizar nas minhas compras.
 •Considero está história atendida se:
@@ -63,7 +63,6 @@ Eu como consumidor preciso encontrar o produto com o menor preço para economiza
 
 3.2	Visão - informação 
 
-![](https://github.com/rafafavaron/Projeto-DS2/blob/master/Untitled%20Diagram.jpg)
 
 3.3	Visão – Computação
 ![](https://github.com/rafafavaron/Projeto-DS2/blob/master/Imagem1.png)
@@ -91,6 +90,5 @@ Tabela 2 - Lista de Requisitos não funcionais
 1 O sistema deve ser pensado para ter disponibilidade de 95% e suportar 100 usuários simultâneos e tempo de resposta de 4 segundos.
 
 2 Usuários sem nenhum treinamento devem conseguir buscar um produto com no máximo dois cliques.
-
 
 
