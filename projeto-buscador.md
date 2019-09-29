@@ -69,7 +69,7 @@ Eu como consumidor preciso encontrar o produto com o menor preço para economiza
 –existir um botão que acessa o site de venda da loja.
 
 3.2	Visão - informação 
-![](https://github.com/rafafavaron/Projeto-DS2/blob/master/dominio.png)
+![](https://github.com/rafafavaron/Projeto-DS2/blob/master/informaçao%20.png)
 
 3.3	Visão – Computação
 ![](https://github.com/rafafavaron/Projeto-DS2/blob/master/computaçao.png)
