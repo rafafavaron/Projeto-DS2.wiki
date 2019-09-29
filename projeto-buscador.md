@@ -98,3 +98,6 @@ Tabela 2 - Lista de Requisitos não funcionais
 
 2 Usuários sem nenhum treinamento devem conseguir buscar um produto com no máximo dois cliques.
 
+![](https://github.com/rafafavaron/Projeto-DS2/blob/master/index.png)
+![](https://github.com/rafafavaron/Projeto-DS2/blob/master/busca.png)
+![](https://github.com/rafafavaron/Projeto-DS2/blob/master/Compra.png)
