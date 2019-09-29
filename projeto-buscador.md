@@ -11,6 +11,7 @@ Revisor:
 
 Versão 01.00
 
+
  
 FOLHA DE CONTROLE DE REVISÕES
 Número da revisão	Data de emissão	Registro de modificações
@@ -98,6 +99,12 @@ Tabela 2 - Lista de Requisitos não funcionais
 
 2 Usuários sem nenhum treinamento devem conseguir buscar um produto com no máximo dois cliques.
 
+6.0 Prototipos de tela
+Index:
 ![](https://github.com/rafafavaron/Projeto-DS2/blob/master/index.png)
+
+Resultado da busca:
 ![](https://github.com/rafafavaron/Projeto-DS2/blob/master/busca.png)
+
+Redirecionamento para o site do Parceiro:
 ![](https://github.com/rafafavaron/Projeto-DS2/blob/master/Compra.png)
