@@ -72,7 +72,7 @@ Eu como consumidor preciso encontrar o produto com o menor preço para economiza
 ![](https://github.com/rafafavaron/Projeto-DS2/blob/master/dominio.png)
 
 3.3	Visão – Computação
-![](https://github.com/rafafavaron/Projeto-DS2/blob/master/Imagem1.png)
+![](https://github.com/rafafavaron/Projeto-DS2/blob/master/computaçao.png)
 
 3.4	Visão – Infraestrutura
  ![](https://github.com/rafafavaron/Projeto-DS2/blob/master/infraestrutura.png)
