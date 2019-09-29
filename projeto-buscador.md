@@ -57,7 +57,7 @@ Um site que ira buscar as melhores empresas na internet que seja confiável e te
 Nessa seção do documento são descritas as visões do sistema, cada visão é uma abordagem ao sistema proposto evidenciando características específicas. Dessa forma, cada visão evidência as informações mais importantes do software para o interesse de análise de cada público alvo.
 
 3.1	Visão – Empresa
- ![](https://github.com/rafafavaron/Projeto-DS2/blob/master/Untitled%20Diagram.jpg)
+ ![](https://github.com/rafafavaron/Projeto-DS2/blob/master/empresa.png)
 
 
 3.1.1	– Modelar os  Processos de Negócio 
