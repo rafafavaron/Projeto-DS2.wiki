@@ -101,7 +101,7 @@ Tabela 2 - Lista de Requisitos não funcionais
 
 6.0 Prototipos de tela
 Index:
-![](https://github.com/rafafavaron/Projeto-DS2/blob/master/index.png)
+![](https://github.com/rafafavaron/Projeto-DS2/blob/master/pagina%20inicial.png)
 
 Resultado da busca:
 ![](https://github.com/rafafavaron/Projeto-DS2/blob/master/busca.png)
