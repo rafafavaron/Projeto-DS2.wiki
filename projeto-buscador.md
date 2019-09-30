@@ -53,11 +53,11 @@ Versão	Data	Razões para alteração	Responsável
 
 Um site que ira buscar as melhores empresas na internet que seja confiável e tenha o melhor preço para o consumirdor, para o consumidor achar rapidamente um site confiável e com um preço barato para economizar sem ter muita procura.
 
-  *1. O caso de uso começa quando o usuário entra em nosso sitema e faz a busca sobre o produto desejado.
-  *2. O sistema faz a busca na base de dados que temos e mostra o resultado na tela.
-    *2.1. O sitema mostra todas as alternativas de sites existentes com nossa parceria, e valores de cada empresa.
-  *3. O Cliente seleciona o site desejado e é redirecionato para dar seguimento a sua busca.
-  *4. Ao final da compra do cliente, nós recebemos uma porcentagem da parceiria acordada com cada empresa que apresentamos em nosso site 
+  * 1. O caso de uso começa quando o usuário entra em nosso sitema e faz a busca sobre o produto desejado.
+  * 2. O sistema faz a busca na base de dados que temos e mostra o resultado na tela.
+    * 2.1. O sitema mostra todas as alternativas de sites existentes com nossa parceria, e valores de cada empresa.
+  * 3. O Cliente seleciona o site desejado e é redirecionato para dar seguimento a sua busca.
+  * 4. Ao final da compra do cliente, nós recebemos uma porcentagem da parceiria acordada com cada empresa que apresentamos em nosso site 
  
 3.      VISÕES
 
