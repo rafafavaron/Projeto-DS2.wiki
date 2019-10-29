@@ -5,4 +5,4 @@ https://github.com/rafafavaron/Projeto-DS2/blob/master/Diagrama%20de%20Classes%2
 
 Modelo de Classe de Domínio Final
 
-https://imgur.com/a/E5gbqxR
+https://imgur.com/7rcRXYM
