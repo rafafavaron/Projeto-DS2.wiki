@@ -1,7 +1,7 @@
 Projeto-DS2
 Modelo de Classes de Domínio e Protótipo
 
-https://github.com/rafafavaron/Projeto-DS2/blob/master/Diagrama%20de%20Classes%20de%20Projeto.PNG
+https://i.imgur.com/P7LMaY0.png
 
 Modelo de Classe de Domínio Final
 
