@@ -1,8 +1,15 @@
 Projeto-DS2
-Modelo de Classes de Domínio e Protótipo
+ ***** Protótipo ******
 
-https://imgur.com/7rcRXYM
+![](https://i.imgur.com/kKCqrlo.jpg)
+![](https://i.imgur.com/h3Bzzux.jpg)
 
-Modelo de Classe de Domínio Final
+ ***** Modelo de Classes de Domínio ******
 
-https://imgur.com/P7LMaY0
+
+![](https://i.imgur.com/P7LMaY0.png)
+
+ ***** Modelo de Classes de Domínio Final ******
+
+
+![](https://i.imgur.com/7rcRXYM.png)
