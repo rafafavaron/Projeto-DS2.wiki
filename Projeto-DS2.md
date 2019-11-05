@@ -15,12 +15,3 @@ Diagrama de Classes Solicitar Afiliação
 Diagrama de Classes Aprovar Afiliação
 
 ![](https://i.imgur.com/4sjszCH.jpg)
-
-Diagrama de Sequencia Solicitar Afiliação
-
-![](https://i.imgur.com/3zqsz6J.jpg)
-
-Diagrama de Sequencia Aprovar Afiliação
-
-![](https://i.imgur.com/dGyVMsl.jpg)
-
