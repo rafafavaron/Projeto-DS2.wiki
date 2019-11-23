@@ -4,9 +4,6 @@ Projeto-DS2
 ![](https://i.imgur.com/kKCqrlo.jpg)
 ![](https://i.imgur.com/h3Bzzux.jpg)
 
-Diagrama de Caso de uso
-
-![](https://i.imgur.com/cHN8I1D.jpg)
 
 Modelo de Classes de Domínio 
 
