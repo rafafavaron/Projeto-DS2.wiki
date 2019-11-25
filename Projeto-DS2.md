@@ -1,8 +1,8 @@
 Projeto-DS2
  ***** Protótipo ******
 
-![](https://i.imgur.com/kKCqrlo.jpg)
-![](https://i.imgur.com/h3Bzzux.jpg)
+![](https://i.imgur.com/WH7nMOr.jpg)
+![](https://i.imgur.com/UfcRzT7.jpg)
 
 
 Modelo de Classes de Domínio 
